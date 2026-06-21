@@ -1,5 +1,5 @@
 /* ==========================================================================
-   EVELLYN LILIAN — MEUS 15 ANOS
+   EVELLYN LILYAN — MEUS 15 ANOS
    Gold particles & subtle micro-interactions
    ========================================================================== */
 
